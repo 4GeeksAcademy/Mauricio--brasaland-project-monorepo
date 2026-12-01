@@ -1,4 +1,5 @@
 Bienvenido a Brasaland
+
 Ingeniería de IA · 4Geeks Academy — Presentación de la empresa
 Brasaland es una cadena de restaurantes de comida a la parrilla fundada en 2008 en Medellín, Colombia. Lo que comenzó como un único local familiar se ha convertido, en quince años, en una cadena de 14 restaurantes propios que operan en dos países: Colombia y Estados Unidos (Florida). La empresa emplea a aproximadamente 115 personas y genera alrededor de 6 millones de dólares en ingresos anuales.
 
