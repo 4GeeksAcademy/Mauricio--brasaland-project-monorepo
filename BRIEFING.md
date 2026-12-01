@@ -34,7 +34,7 @@ Mariana ha creado un equipo interno llamado Brasaland Digital para cambiar esta 
 Tú formas parte de ese equipo.
 
 Los departamentos y sus problemas
-🍖 Operaciones de restaurante
+🍖 Operaciones del restaurante
 Director: Felipe Guerrero
 
 Cada una de las 14 sucursales opera prácticamente de forma aislada. No existe una visión centralizada: Felipe desconoce en tiempo real cuántas personas fueron atendidas hoy en la sucursal del centro de Medellín o si el restaurante de Miami está teniendo una semana floja. Los pedidos de ingredientes se realizan por WhatsApp o teléfono, lo que provoca exceso de existencias en algunas sucursales y desabastecimiento en otras. Los informes de turno se completan en papel o en Excel y se envían a Recursos Humanos semanalmente.
@@ -91,4 +91,3 @@ Complejidad multimercado : construir sistemas que funcionen simultáneamente en 
 Operaciones a gran escala : 14 ubicaciones físicas que generan datos que deben ser capturados, unificados y presentados en tiempo real.
 Un ámbito con el que todo el mundo puede identificarse : todo el mundo entiende a qué se dedica un restaurante, lo que facilita centrarse en la ingeniería.
 Los desafíos de IA en Brasaland abarcan desde la previsión de la demanda de ingredientes y la personalización de menús hasta agentes de soporte multilingües y telemetría de ventas en tiempo real. Si desea crear sistemas cuyo valor un empresario sin conocimientos técnicos comprenda de inmediato, Brasaland es la empresa ideal.
-
